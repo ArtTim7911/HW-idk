@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebStudio - Студія веб-дизайну</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo"><span class="logo-web">Web</span>Studio</a>
+                <ul class="nav-list">
+                    <li><a href="#studio" class="nav-link active">Студія</a></li>
+                    <li><a href="#portfolio" class="nav-link">Портфоліо</a></li>
+                    <li><a href="#contacts" class="nav-link">Контакти</a></li>
+                </ul>
+                <a href="mailto:info@devstudio.com" class="contact-link">info@devstudio.com</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Ефективні рішення для вашого бізнесу</h1>
+            <button class="hero-button">Замовити послугу</button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="studio">
+        <div class="container">
+            <h2 class="section-title">Наші переваги</h2>
+            <ul class="features-list">
+                <li class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="70" height="70" viewBox="0 0 70 70">
+                            <rect width="70" height="70" rx="10" fill="url(#grad1)"/>
+                            <defs>
+                                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4D96FF;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#2E5C8A;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <text x="35" y="40" text-anchor="middle" font-size="32" fill="white" font-weight="bold">⚙</text>
+                        </svg>
+                    </div>
+                    <h3>УВАГА ДО ДЕТАЛЕЙ</h3>
+                    <p>Ідеальний результат досягається завдяки детальному дослідженню вимог клієнта і ретельному аналізу.</p>
+                </li>
+                <li class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="70" height="70" viewBox="0 0 70 70">
+                            <rect width="70" height="70" rx="10" fill="url(#grad2)"/>
+                            <defs>
+                                <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FF6B6B;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#C92A2A;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <text x="35" y="40" text-anchor="middle" font-size="32" fill="white" font-weight="bold">📱</text>
+                        </svg>
+                    </div>
+                    <h3>ПУНКТУАЛЬНІСТЬ</h3>
+                    <p>Завданнями ми уважно чітко закріплюємо точні строки доставки готового проекту клієнту.</p>
+                </li>
+                <li class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="70" height="70" viewBox="0 0 70 70">
+                            <rect width="70" height="70" rx="10" fill="url(#grad3)"/>
+                            <defs>
+                                <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#51CF66;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#2B8A3E;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <text x="35" y="40" text-anchor="middle" font-size="32" fill="white" font-weight="bold">💼</text>
+                        </svg>
+                    </div>
+                    <h3>ПЛАНУВАННЯ</h3>
+                    <p>Для кожного клієнта ми розробляємо спеціалізовану схему розвитку послуг, яка відповідає його потребам.</p>
+                </li>
+                <li class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="70" height="70" viewBox="0 0 70 70">
+                            <rect width="70" height="70" rx="10" fill="url(#grad4)"/>
+                            <defs>
+                                <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FFD93D;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#F39C12;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <text x="35" y="40" text-anchor="middle" font-size="32" fill="white" font-weight="bold">🚀</text>
+                        </svg>
+                    </div>
+                    <h3>СУЧАСНІ ТЕХНОЛОГІЇ</h3>
+                    <p>Ми використовуємо найновіші технології для розробки якісних веб-сайтів, що приносять результати.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Чим ми займаємось</h2>
+            <ul class="services-list">
+                <li class="service-item">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='294'%3E%3Crect width='370' height='294' fill='%23f5f5f5'/%3E%3C/svg%3E" alt="Десктопні додатки">
+                    <div class="service-label">Десктопні додатки</div>
+                </li>
+                <li class="service-item">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='294'%3E%3Crect width='370' height='294' fill='%23e8e8e8'/%3E%3C/svg%3E" alt="Мобільні додатки">
+                    <div class="service-label">Мобільні додатки</div>
+                </li>
+                <li class="service-item">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='294'%3E%3Crect width='370' height='294' fill='%23d4d4d4'/%3E%3C/svg%3E" alt="Дизайнерські рішення">
+                    <div class="service-label">Дизайнерські рішення</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team">
+        <div class="container">
+            <h2 class="section-title">Наша команда</h2>
+            <ul class="team-list">
+                <li class="team-card">
+                    <div class="team-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='270' height='260'%3E%3Crect width='270' height='260' fill='%23f0f0f0'/%3E%3C/svg%3E" alt="Ігор Дем'яненко">
+                    </div>
+                    <h3>Ігор Дем'яненко</h3>
+                    <p class="position">Product Designer</p>
+                    <ul class="social-links">
+                        <li><a href="#" class="social-link">in</a></li>
+                        <li><a href="#" class="social-link">tw</a></li>
+                        <li><a href="#" class="social-link">fb</a></li>
+                        <li><a href="#" class="social-link">li</a></li>
+                    </ul>
+                </li>
+                <li class="team-card">
+                    <div class="team-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='270' height='260'%3E%3Crect width='270' height='260' fill='%23ececec'/%3E%3C/svg%3E" alt="Ольга Репіна">
+                    </div>
+                    <h3>Ольга Репіна</h3>
+                    <p class="position">Frontend Developer</p>
+                    <ul class="social-links">
+                        <li><a href="#" class="social-link">in</a></li>
+                        <li><a href="#" class="social-link">tw</a></li>
+                        <li><a href="#" class="social-link">fb</a></li>
+                        <li><a href="#" class="social-link">li</a></li>
+                    </ul>
+                </li>
+                <li class="team-card">
+                    <div class="team-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='270' height='260'%3E%3Crect width='270' height='260' fill='%23e8e8e8'/%3E%3C/svg%3E" alt="Микола Тарасов">
+                    </div>
+                    <h3>Микола Тарасов</h3>
+                    <p class="position">Marketing</p>
+                    <ul class="social-links">
+                        <li><a href="#" class="social-link">in</a></li>
+                        <li><a href="#" class="social-link">tw</a></li>
+                        <li><a href="#" class="social-link">fb</a></li>
+                        <li><a href="#" class="social-link">li</a></li>
+                    </ul>
+                </li>
+                <li class="team-card">
+                    <div class="team-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='270' height='260'%3E%3Crect width='270' height='260' fill='%23e4e4e4'/%3E%3C/svg%3E" alt="Михайло Єрмаков">
+                    </div>
+                    <h3>Михайло Єрмаков</h3>
+                    <p class="position">UI Designer</p>
+                    <ul class="social-links">
+                        <li><a href="#" class="social-link">in</a></li>
+                        <li><a href="#" class="social-link">tw</a></li>
+                        <li><a href="#" class="social-link">fb</a></li>
+                        <li><a href="#" class="social-link">li</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Портфоліо</h2>
+            <ul class="portfolio-list">
+                <li class="portfolio-card">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='294'%3E%3Crect width='370' height='294' fill='%23f9f9f9'/%3E%3C/svg%3E" alt="Веб-сайт Технокряк">
+                    <div class="portfolio-info">
+                        <h3>Технокряк</h3>
+                        <p>Веб-сайт</p>
+                    </div>
+                </li>
+                <li class="portfolio-card">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='294'%3E%3Crect width='370' height='294' fill='%23f7f7f7'/%3E%3C/svg%3E" alt="Постер New Orlean vs Golden Star">
+                    <div class="portfolio-info">
+                        <h3>Постер New Orlean vs Golden Star</h3>
+                        <p>Дизайн</p>
+                    </div>
+                </li>
+                <li class="portfolio-card">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='294'%3E%3Crect width='370' height='294' fill='%23f5f5f5'/%3E%3C/svg%3E" alt="Ресторан Seafood">
+                    <div class="portfolio-info">
+                        <h3>Ресторан Seafood</h3>
+                        <p>Додаток</p>
+                    </div>
+                </li>
+                <li class="portfolio-card">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='294'%3E%3Crect width='370' height='294' fill='%23f3f3f3'/%3E%3C/svg%3E" alt="Проект Prime">
+                    <div class="portfolio-info">
+                        <h3>Проект Prime</h3>
+                        <p>Маркетинг</p>
+                    </div>
+                </li>
+                <li class="portfolio-card">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='294'%3E%3Crect width='370' height='294' fill='%23f1f1f1'/%3E%3C/svg%3E" alt="Проект Boxes">
+                    <div class="portfolio-info">
+                        <h3>Проект Boxes</h3>
+                        <p>Додаток</p>
+                    </div>
+                </li>
+                <li class="portfolio-card">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='294'%3E%3Crect width='370' height='294' fill='%23efefef'/%3E%3C/svg%3E" alt="Веб-сайт Inspiration has no Borders">
+                    <div class="portfolio-info">
+                        <h3>Веб-сайт Inspiration has no Borders</h3>
+                        <p>Веб-сайт</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section class="clients">
+        <div class="container">
+            <h2 class="section-title">Постійні клієнти</h2>
+            <ul class="clients-list">
+                <li class="client-item"><span>YA & CO</span></li>
+                <li class="client-item"><span>TagLine Here</span></li>
+                <li class="client-item"><span>Company</span></li>
+                <li class="client-item"><span>Foster</span></li>
+                <li class="client-item"><span>Brand</span></li>
+                <li class="client-item"><span>Cube</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="#" class="logo"><span class="logo-web">Web</span>Studio</a>
+                    <address>
+                        <ul>
+                            <li><a href="https://goo.gl/maps/kLJfcCfXpxBjhP8y9" class="address-link">м. Київ, пр-т Лесі Українки, 26</a></li>
+                            <li><a href="mailto:info@devstudio.com" class="contact-link">info@devstudio.com</a></li>
+                            <li><a href="tel:+380961111111" class="contact-link">+38 096 111 11 11</a></li>
+                        </ul>
+                    </address>
+                </div>
+                <div class="footer-section">
+                    <h3>Приєднуйтеся</h3>
+                    <ul class="social-links">
+                        <li><a href="#" class="social-link">Instagram</a></li>
+                        <li><a href="#" class="social-link">Twitter</a></li>
+                        <li><a href="#" class="social-link">Facebook</a></li>
+                        <li><a href="#" class="social-link">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2024 WebStudio. Усі права захищені.</p>
+        </div>
+    </footer>
+</body>
+</html>
